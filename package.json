@@ -1,0 +1,25 @@
+{
+  "name": "playwright-api-framework",
+  "version": "1.0.0",
+  "description": "Framework is used for API testing",
+  "homepage": "https://github.com/pravin9900/Playwright-API-Framework#readme",
+  "bugs": {
+    "url": "https://github.com/pravin9900/Playwright-API-Framework/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pravin9900/Playwright-API-Framework.git"
+  },
+  "license": "ISC",
+  "author": "Pravin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "dependencies": {
+    "playwright": "^1.65.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
