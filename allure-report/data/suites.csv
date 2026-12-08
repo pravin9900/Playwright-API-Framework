@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1610","has title","chromium","2026-12-06","passed","2026-12-06","","example.spec.ts","",""
+"","2511","get started link","chromium","2026-12-06","passed","2026-12-06","","example.spec.ts","",""

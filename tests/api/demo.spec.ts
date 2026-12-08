@@ -1,11 +1,9 @@
-import {test, expect} from'@playwright/test' ;
-
-test('Get All user daat', async({request})=>{
-    const response = await request.get('https://jsonplaceholder.typicode.com/users');
-
-    expect(response.status()).toBe(200);
-
-    const data = await response.json();
-
-    expect(data.length).toBeGreaterThan(0);
-})
+import {test, expect} from '../../src/api/fixtures/apiFixtures';
+ 
+test('Validate user profile', { tag: '@smoke' }, async ({userService}) =>
+{
+  const response = await userService.getProfile();
+  expect(response.ok()).toBeTruthy();
+  const body = await response.json();
+  expect(body.username).toBe('emilys');
+});
