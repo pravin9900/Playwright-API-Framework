@@ -7,3 +7,6 @@ test('Validate user profile', { tag: '@smoke' }, async ({userService}) =>
   const body = await response.json();
   expect(body.username).toBe('emilys');
 });
+
+
+//allure open /path/to/extracted/allure-report
